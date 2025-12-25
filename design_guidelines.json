@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "project_name": "StudyOS",
+    "version": "1.0",
+    "designer": "E1",
+    "theme_archetype": "Soft Utility (Archetype 3 + 4 Hybrid)",
+    "description": "A minimalist, AI-powered study operating system bridging B2B authority with B2C engagement."
+  },
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": ["Outfit", "sans-serif"],
+        "body": ["Inter", "sans-serif"],
+        "mono": ["JetBrains Mono", "monospace"]
+      },
+      "weights": {
+        "heading": "600 (SemiBold) or 500 (Medium)",
+        "body": "400 (Regular)",
+        "emphasis": "600 (SemiBold)"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-6xl tracking-tight leading-none",
+        "h2": "text-3xl md:text-4xl tracking-tight",
+        "h3": "text-2xl md:text-3xl tracking-normal",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "caption": "text-sm text-muted-foreground tracking-wide uppercase"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "name": "Electric Violet",
+          "hex": "#6D28D9",
+          "tailwind": "violet-700",
+          "usage": "Primary CTAs, Active States, Brand Accents"
+        },
+        "secondary": {
+          "name": "Academic Gold",
+          "hex": "#F59E0B",
+          "tailwind": "amber-500",
+          "usage": "Highlights, 'Important' tags, Progress indicators"
+        },
+        "background": {
+          "light": "#FAFAFA",
+          "dark": "#09090B",
+          "paper": "#FFFFFF"
+        },
+        "surface": {
+          "light": "#FFFFFF",
+          "dark": "#18181B",
+          "subtle": "#F4F4F5"
+        },
+        "text": {
+          "primary": "#18181B",
+          "secondary": "#71717A",
+          "tertiary": "#A1A1AA"
+        }
+      },
+      "semantic": {
+        "success": "emerald-600",
+        "warning": "amber-500",
+        "error": "rose-600",
+        "info": "blue-500"
+      }
+    },
+    "visual_enhancers": {
+      "radius": {
+        "default": "0.75rem (12px)",
+        "sm": "0.5rem (8px)",
+        "lg": "1rem (16px)",
+        "pill": "9999px"
+      },
+      "shadows": {
+        "soft": "0 2px 10px rgba(0, 0, 0, 0.03)",
+        "float": "0 10px 30px -10px rgba(0, 0, 0, 0.08)",
+        "glow": "0 0 20px rgba(109, 40, 217, 0.15)"
+      },
+      "glassmorphism": {
+        "light": "bg-white/70 backdrop-blur-xl border-white/20 shadow-sm",
+        "dark": "bg-black/60 backdrop-blur-xl border-white/10 shadow-sm"
+      }
+    }
+  },
+  "layout_strategies": {
+    "marketing": {
+      "grid_type": "Tetris Grid",
+      "rules": [
+        "Use grid-cols-12 for desktop.",
+        "Never center text by default; use asymmetry.",
+        "Use 'bento' style boxes for feature showcases.",
+        "Mix 3+ disparate disciplines: Swiss Poster (Typography) + SaaS (Cleanliness) + Editorial (Layout)."
+      ]
+    },
+    "dashboard": {
+      "grid_type": "Control Room Grid",
+      "rules": [
+        "Dense, information-rich layout.",
+        "Use 'Cardless' design for lists to save space.",
+        "Sidebar navigation with collapsible state.",
+        "Top bar for global search and quick actions."
+      ]
+    },
+    "mobile_learning": {
+      "interaction_model": "Vertical Swipe (TikTok Style)",
+      "rules": [
+        "Full-screen cards (h-[90vh]).",
+        "Snap scrolling mandatory.",
+        "Floating action buttons for 'I know this' / 'Study again'.",
+        "Progress bar at top."
+      ]
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-6 rounded-full font-medium transition-transform active:scale-95",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-6 rounded-full font-medium",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 rounded-lg",
+      "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-6 rounded-full"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground rounded-xl border shadow-sm p-6",
+      "interactive": "bg-card text-card-foreground rounded-xl border shadow-sm p-6 hover:shadow-md transition-all cursor-pointer hover:-translate-y-1",
+      "glass": "bg-white/50 backdrop-blur-md border border-white/20 shadow-sm rounded-xl p-6"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_student": {
+        "url": "https://images.pexels.com/photos/6894208/pexels-photo-6894208.jpeg",
+        "alt": "Student studying at a minimalist desk",
+        "usage": "Landing page hero section (Student tab)"
+      },
+      "hero_classroom": {
+        "url": "https://images.pexels.com/photos/8456143/pexels-photo-8456143.jpeg",
+        "alt": "Bright modern classroom",
+        "usage": "Landing page hero section (School tab)"
+      },
+      "abstract_bg_1": {
+        "url": "https://images.unsplash.com/photo-1676395564210-c6ce3d4b40f7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMHNoYXBlcyUyMDNkJTIwbWluaW1hbGlzdHxlbnwwfHx8fDE3NjY2MDA3Mzl8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Abstract geometric waves",
+        "usage": "Background texture for 'AI Generation' section"
+      },
+      "abstract_bg_2": {
+        "url": "https://images.pexels.com/photos/18069239/pexels-photo-18069239.png",
+        "alt": "3D Minimalist Shape",
+        "usage": "Feature card decoration"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px or 2px. Consistent sizing (w-5 h-5)."
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "presets": {
+      "fade_in_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5, "ease": "easeOut" }
+      },
+      "stagger_container": {
+        "hidden": { "opacity": 0 },
+        "show": {
+          "opacity": 1,
+          "transition": {
+            "staggerChildren": 0.1
+          }
+        }
+      },
+      "card_swipe": {
+        "drag": "y",
+        "dragConstraints": { "top": 0, "bottom": 0 },
+        "dragElastic": 0.2
+      }
+    }
+  },
+  "implementation_rules": {
+    "tailwind_config": {
+      "extend": {
+        "fontFamily": {
+          "sans": ["Inter", "sans-serif"],
+          "heading": ["Outfit", "sans-serif"]
+        },
+        "colors": {
+          "brand": {
+            "50": "#f5f3ff",
+            "100": "#ede9fe",
+            "200": "#ddd6fe",
+            "300": "#c4b5fd",
+            "400": "#a78bfa",
+            "500": "#8b5cf6",
+            "600": "#7c3aed",
+            "700": "#6d28d9",
+            "800": "#5b21b6",
+            "900": "#4c1d95",
+            "950": "#2e1065"
+          }
+        }
+      }
+    },
+    "anti_patterns": [
+      "Do not use 'Inter' for headings.",
+      "Do not use full-screen gradients; use subtle noise or mesh gradients.",
+      "Do not center everything; use asymmetry.",
+      "Do not use default HTML inputs; always use Shadcn components."
+    ],
+    "accessibility": [
+      "Ensure text contrast ratio > 4.5:1.",
+      "All interactive elements must have focus states.",
+      "Use 'data-testid' for all interactive elements."
+    ]
+  },
+  "universal_guidelines": {
+    "general": [
+      "Create depth through layered design elements with z-index hierarchy.",
+      "Use glass-morphism effects with backdrop filters (12-24px blur).",
+      "Every interaction needs micro-animations.",
+      "Use 2-3x more spacing than feels comfortable."
+    ],
+    "components": [
+      "Prioritize using pre-existing components from src/components/ui.",
+      "Components MUST use named exports.",
+      "Pages MUST use default exports."
+    ]
+  }
+}
